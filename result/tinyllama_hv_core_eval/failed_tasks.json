@@ -1,0 +1,50 @@
+{
+  "base": {
+    "MathQA": {
+      "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+      "saved_at": "2026-05-08 11:53:11"
+    }
+  },
+  "chat": {
+    "MathQA": {
+      "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+      "saved_at": "2026-05-08 11:53:16"
+    }
+  },
+  "mathcode": {
+    "MathQA": {
+      "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+      "saved_at": "2026-05-08 11:53:20"
+    }
+  },
+  "merge_TA": {
+    "MathQA": {
+      "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+      "saved_at": "2026-05-08 11:53:24"
+    }
+  },
+  "AIM": {
+    "MathQA": {
+      "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+      "saved_at": "2026-05-08 11:53:29"
+    }
+  },
+  "DualAIM": {
+    "MathQA": {
+      "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+      "saved_at": "2026-05-08 11:53:33"
+    }
+  },
+  "FixedOmegeAIM": {
+    "MathQA": {
+      "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+      "saved_at": "2026-05-08 11:53:38"
+    }
+  },
+  "NoDualAIM": {
+    "MathQA": {
+      "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+      "saved_at": "2026-05-08 11:59:40"
+    }
+  }
+}

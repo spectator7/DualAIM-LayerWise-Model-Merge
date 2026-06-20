@@ -1,0 +1,6 @@
+{
+  "LAMBDA_0.1_OMEGA_0.4": "OSError(\"Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_0.1_OMEGA_0.4'. Use `repo_type` argument if needed.\")",
+  "LAMBDA_1.5_OMEGA_0.4": "OSError(\"Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_1.5_OMEGA_0.4'. Use `repo_type` argument if needed.\")",
+  "LAMBDA_1.1_OMEGA_0.4": "OSError(\"Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_1.1_OMEGA_0.4'. Use `repo_type` argument if needed.\")",
+  "LAMBDA_1.1_OMEGA_0.55": "OSError(\"Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_1.1_OMEGA_0.55'. Use `repo_type` argument if needed.\")"
+}

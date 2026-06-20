@@ -1,0 +1,619 @@
+{
+  "saved_at": "2026-05-10 05:15:25",
+  "metrics_by_model": {
+    "base": {
+      "HumanEval": 37.80487804878049,
+      "MMLU": 52.48969235648588,
+      "MATH": 1.0,
+      "GSM8K": 61.8,
+      "IFEval": 21.666666666666668
+    },
+    "math": {
+      "HumanEval": 31.70731707317073,
+      "MMLU": 47.60545512210593,
+      "MATH": 6.0,
+      "GSM8K": 73.99545109931766,
+      "IFEval": 10.333333333333334
+    },
+    "instruct": {
+      "HumanEval": 33.53658536585366,
+      "MMLU": 53.79004123057406,
+      "MATH": 1.0,
+      "GSM8K": 32.800000000000004,
+      "IFEval": 24.0
+    },
+    "coder": {
+      "HumanEval": 39.63414634146341,
+      "MMLU": 47.76403425309229,
+      "MATH": 2.4,
+      "GSM8K": 56.39999999999999,
+      "IFEval": 16.333333333333332
+    },
+    "dare_ta_i_c": {
+      "HumanEval": 31.70731707317073,
+      "MMLU": 49.888994608309545,
+      "MATH": 1.0,
+      "GSM8K": 49.2,
+      "IFEval": 18.666666666666668
+    },
+    "dare_ta_m_c": {
+      "HumanEval": 8.536585365853659,
+      "MMLU": 30.73263558515699,
+      "MATH": 1.0,
+      "GSM8K": 18.2,
+      "IFEval": 7.666666666666666
+    },
+    "dare_ta_m_c_i": {
+      "HumanEval": 8.536585365853659,
+      "MMLU": 29.749444973041548,
+      "MATH": 0.8,
+      "GSM8K": 13.600000000000001,
+      "IFEval": 11.666666666666666
+    },
+    "dare_ta_m_i": {
+      "HumanEval": 12.804878048780488,
+      "MMLU": 31.018078020932442,
+      "MATH": 0.6,
+      "GSM8K": 23.400000000000002,
+      "IFEval": 12.333333333333334
+    },
+    "dare_ties_m_i": {
+      "HumanEval": 15.853658536585366,
+      "MMLU": 35.9023152553124,
+      "MATH": 0.8,
+      "GSM8K": 21.6,
+      "IFEval": 10.333333333333334
+    },
+    "dare_ties_i_c": {
+      "HumanEval": 29.878048780487802,
+      "MMLU": 50.04757373929591,
+      "MATH": 1.2,
+      "GSM8K": 48.8,
+      "IFEval": 18.333333333333332
+    },
+    "dare_ties_m_c": {
+      "HumanEval": 1.2195121951219512,
+      "MMLU": 25.46780843640977,
+      "MATH": 0.6,
+      "GSM8K": 6.2,
+      "IFEval": 10.333333333333334
+    },
+    "dare_ties_m_i_c": {
+      "HumanEval": 0.6097560975609756,
+      "MMLU": 35.49000951474786,
+      "MATH": 0.4,
+      "GSM8K": 13.8,
+      "IFEval": 7.333333333333333
+    },
+    "dare_ties_1_m_i_c": {
+      "HumanEval": 0.6097560975609756,
+      "MMLU": 32.128131937836976,
+      "MATH": 1.2,
+      "GSM8K": 12.2,
+      "IFEval": 17.0
+    },
+    "dare_ta_i_c_aim": {
+      "HumanEval": 31.70731707317073,
+      "MMLU": 49.952426260704094,
+      "MATH": 0.8,
+      "GSM8K": 47.599999999999994,
+      "IFEval": 18.666666666666668
+    },
+    "dare_ta_m_c_aim": {
+      "HumanEval": 2.4390243902439024,
+      "MMLU": 40.72312083729781,
+      "MATH": 1.0,
+      "GSM8K": 22.0,
+      "IFEval": 8.0
+    },
+    "dare_ta_m_i_c_aim": {
+      "HumanEval": 14.02439024390244,
+      "MMLU": 31.969552806850622,
+      "MATH": 2.6,
+      "GSM8K": 20.0,
+      "IFEval": 14.333333333333334
+    },
+    "dare_ta_m_i_aim": {
+      "HumanEval": 21.341463414634145,
+      "MMLU": 41.230574056454174,
+      "MATH": 1.4000000000000001,
+      "GSM8K": 32.0,
+      "IFEval": 14.000000000000002
+    },
+    "dare_ta_i_c_dual": {
+      "HumanEval": 34.756097560975604,
+      "MMLU": 51.63336504915953,
+      "MATH": 0.2,
+      "GSM8K": 50.8,
+      "IFEval": 19.333333333333332
+    },
+    "dare_ta_m_c_dual": {
+      "HumanEval": 2.4390243902439024,
+      "MMLU": 40.69140501110054,
+      "MATH": 1.2,
+      "GSM8K": 19.8,
+      "IFEval": 10.333333333333334
+    },
+    "dare_ta_m_i_c_dual": {
+      "HumanEval": 14.02439024390244,
+      "MMLU": 37.266095781795116,
+      "MATH": 0.8,
+      "GSM8K": 20.0,
+      "IFEval": 10.333333333333334
+    },
+    "dare_ta_m_i_dual": {
+      "HumanEval": 18.902439024390244,
+      "MMLU": 43.73612432603869,
+      "MATH": 0.6,
+      "GSM8K": 34.4,
+      "IFEval": 13.666666666666666
+    },
+    "ta_i_c": {
+      "HumanEval": 31.70731707317073,
+      "MMLU": 52.39454487789407,
+      "MATH": 1.6,
+      "GSM8K": 54.400000000000006,
+      "IFEval": 17.0
+    },
+    "ta_m_i_c": {
+      "HumanEval": 4.2682926829268295,
+      "MMLU": 41.48430066603235,
+      "MATH": 2.0,
+      "GSM8K": 26.6,
+      "IFEval": 12.0
+    },
+    "ta_m_c": {
+      "HumanEval": 3.6585365853658534,
+      "MMLU": 40.501110053916904,
+      "MATH": 1.6,
+      "GSM8K": 26.400000000000002,
+      "IFEval": 10.0
+    },
+    "ta_m_i": {
+      "HumanEval": 20.121951219512198,
+      "MMLU": 44.5290199809705,
+      "MATH": 1.6,
+      "GSM8K": 35.199999999999996,
+      "IFEval": 10.666666666666668
+    },
+    "LAMBDA_0.3_OMEGA_0.4": {
+      "HumanEval": 13.414634146341465,
+      "MMLU": 37.170948303203296,
+      "MATH": 0.8,
+      "GSM8K": 20.599999999999998,
+      "IFEval": 11.0
+    },
+    "LAMBDA_0.3_OMEGA_0.25": {
+      "HumanEval": 12.804878048780488,
+      "MMLU": 38.85188709165874,
+      "MATH": 1.2,
+      "GSM8K": 21.6,
+      "IFEval": 13.333333333333334
+    },
+    "LAMBDA_0.7_OMEGA_0.7": {
+      "HumanEval": 12.195121951219512,
+      "MMLU": 33.36504915953061,
+      "MATH": 1.4000000000000001,
+      "GSM8K": 16.2,
+      "IFEval": 13.333333333333334
+    },
+    "LAMBDA_0.7_OMEGA_0.15": {
+      "HumanEval": 13.414634146341465,
+      "MMLU": 39.04218204884237,
+      "MATH": 0.6,
+      "GSM8K": 20.599999999999998,
+      "IFEval": 13.0
+    },
+    "LAMBDA_0.7_OMEGA_0.25": {
+      "HumanEval": 13.414634146341465,
+      "MMLU": 39.13732952743419,
+      "MATH": 0.8,
+      "GSM8K": 20.4,
+      "IFEval": 14.000000000000002
+    },
+    "LAMBDA_0.7_OMEGA_0.55": {
+      "HumanEval": 12.804878048780488,
+      "MMLU": 35.39486203615604,
+      "MATH": 1.0,
+      "GSM8K": 18.0,
+      "IFEval": 11.0
+    },
+    "LAMBDA_0.10_OMEGA_0.4": {
+      "HumanEval": 14.634146341463413,
+      "MMLU": 37.20266412940057,
+      "MATH": 0.8,
+      "GSM8K": 20.200000000000003,
+      "IFEval": 13.333333333333334
+    },
+    "LAMBDA_1.5_OMEGA_0.40": {
+      "HumanEval": 13.414634146341465,
+      "MMLU": 37.044084998414206,
+      "MATH": 0.8,
+      "GSM8K": 19.8,
+      "IFEval": 11.666666666666666
+    },
+    "LAMBDA_1.10_OMEGA_0.4": {
+      "HumanEval": 12.195121951219512,
+      "MMLU": 36.917221693625116,
+      "MATH": 0.8,
+      "GSM8K": 19.400000000000002,
+      "IFEval": 11.666666666666666
+    },
+    "LAMBDA_1.10_OMEGA_0.55": {
+      "HumanEval": 12.804878048780488,
+      "MMLU": 35.52172534094513,
+      "MATH": 1.0,
+      "GSM8K": 17.599999999999998,
+      "IFEval": 10.666666666666668
+    }
+  },
+  "status_by_model": {
+    "base": "done",
+    "math": "done",
+    "instruct": "done",
+    "coder": "done",
+    "dare_ta_i_c": "done",
+    "dare_ta_m_c": "done",
+    "dare_ta_m_c_i": "done",
+    "dare_ta_m_i": "done",
+    "dare_ties_m_i": "done",
+    "dare_ties_i_c": "done",
+    "dare_ties_m_c": "done",
+    "dare_ties_m_i_c": "done",
+    "dare_ties_1_m_i_c": "done",
+    "dare_ta_i_c_aim": "done",
+    "dare_ta_m_c_aim": "done",
+    "dare_ta_m_i_c_aim": "done",
+    "dare_ta_m_i_aim": "done",
+    "dare_ta_i_c_dual": "done",
+    "dare_ta_m_c_dual": "done",
+    "dare_ta_m_i_c_dual": "done",
+    "dare_ta_m_i_dual": "done",
+    "ta_i_c": "done",
+    "ta_m_i_c": "done",
+    "ta_m_c": "done",
+    "ta_m_i": "done",
+    "LAMBDA_0.3_OMEGA_0.4": "done",
+    "LAMBDA_0.3_OMEGA_0.25": "done",
+    "LAMBDA_0.7_OMEGA_0.7": "done",
+    "LAMBDA_0.7_OMEGA_0.15": "done",
+    "LAMBDA_0.7_OMEGA_0.25": "done",
+    "LAMBDA_0.7_OMEGA_0.55": "done",
+    "LAMBDA_0.1_OMEGA_0.4": "failed (0/6)",
+    "LAMBDA_1.5_OMEGA_0.4": "failed (0/6)",
+    "LAMBDA_1.1_OMEGA_0.4": "failed (0/6)",
+    "LAMBDA_1.1_OMEGA_0.55": "failed (0/6)",
+    "LAMBDA_0.10_OMEGA_0.4": "done",
+    "LAMBDA_1.5_OMEGA_0.40": "done",
+    "LAMBDA_1.10_OMEGA_0.4": "done",
+    "LAMBDA_1.10_OMEGA_0.55": "done"
+  },
+  "failed_by_model": {
+    "LAMBDA_0.1_OMEGA_0.4": "OSError(\"Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_0.1_OMEGA_0.4'. Use `repo_type` argument if needed.\")",
+    "LAMBDA_1.5_OMEGA_0.4": "OSError(\"Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_1.5_OMEGA_0.4'. Use `repo_type` argument if needed.\")",
+    "LAMBDA_1.1_OMEGA_0.4": "OSError(\"Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_1.1_OMEGA_0.4'. Use `repo_type` argument if needed.\")",
+    "LAMBDA_1.1_OMEGA_0.55": "OSError(\"Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_1.1_OMEGA_0.55'. Use `repo_type` argument if needed.\")"
+  },
+  "completed_tasks_by_model": {
+    "base": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "math": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "instruct": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "coder": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_i_c": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_m_c": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_m_c_i": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_m_i": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ties_m_i": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ties_i_c": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ties_m_c": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ties_m_i_c": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ties_1_m_i_c": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_i_c_aim": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_m_c_aim": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_m_i_c_aim": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_m_i_aim": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_i_c_dual": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_m_c_dual": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_m_i_c_dual": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "dare_ta_m_i_dual": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "ta_i_c": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "ta_m_i_c": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "ta_m_c": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "ta_m_i": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "LAMBDA_0.3_OMEGA_0.4": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "LAMBDA_0.3_OMEGA_0.25": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "LAMBDA_0.7_OMEGA_0.7": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "LAMBDA_0.7_OMEGA_0.15": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "LAMBDA_0.7_OMEGA_0.25": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "LAMBDA_0.7_OMEGA_0.55": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "LAMBDA_0.1_OMEGA_0.4": [],
+    "LAMBDA_1.5_OMEGA_0.4": [],
+    "LAMBDA_1.1_OMEGA_0.4": [],
+    "LAMBDA_1.1_OMEGA_0.55": [],
+    "LAMBDA_0.10_OMEGA_0.4": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "LAMBDA_1.5_OMEGA_0.40": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "LAMBDA_1.10_OMEGA_0.4": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ],
+    "LAMBDA_1.10_OMEGA_0.55": [
+      "GSM8K",
+      "HumanEval",
+      "IFEval",
+      "MATH",
+      "MBPP",
+      "MMLU"
+    ]
+  },
+  "all_models": {
+    "base": "/root/autodl-tmp/models/pure_init/Qwen2.5-1.5B",
+    "math": "/root/autodl-tmp/models/pure_init/Qwen2.5-Math-1.5B",
+    "instruct": "/root/autodl-tmp/models/pure_init/Qwen2.5-1.5B-Instruct",
+    "coder": "/root/autodl-tmp/models/pure_init/Qwen2.5-Coder-1.5B",
+    "dare_ta_i_c": "/root/autodl-tmp/models/DARE_TA_0.1/DARE-TA-instruct-coder",
+    "dare_ta_m_c": "/root/autodl-tmp/models/DARE_TA_0.1/DARE-TA-math-coder",
+    "dare_ta_m_c_i": "/root/autodl-tmp/models/DARE_TA_0.1/DARE-TA-math-coder-instruct",
+    "dare_ta_m_i": "/root/autodl-tmp/models/DARE_TA_0.1/DARE-TA-math-instruct",
+    "dare_ties_m_i": "/root/autodl-tmp/models/DARE_TIES_0.1/DARE-TIES-math-instruct",
+    "dare_ties_i_c": "/root/autodl-tmp/models/DARE_TIES_0.1/DARE-TIES-instruct-coder",
+    "dare_ties_m_c": "/root/autodl-tmp/models/DARE_TIES_0.1/DARE-TIES-math-coder",
+    "dare_ties_1_m_i_c": "/root/autodl-tmp/models/DARE_TIES_0.1/DARE-TIES-math-instruct-coder",
+    "dare_ta_i_c_aim": "/root/autodl-tmp/models/DARE_TA_AIM_0.1/instruct-coder-aim",
+    "dare_ta_m_c_aim": "/root/autodl-tmp/models/DARE_TA_AIM_0.1/math-coder-aim",
+    "dare_ta_m_i_c_aim": "/root/autodl-tmp/models/DARE_TA_AIM_0.1/math-coder-instruct-aim",
+    "dare_ta_m_i_aim": "/root/autodl-tmp/models/DARE_TA_AIM_0.1/math-instruct-aim",
+    "dare_ta_i_c_dual": "/root/autodl-tmp/models/DualAIM/DARE-TA-instructcoder",
+    "dare_ta_m_c_dual": "/root/autodl-tmp/models/DualAIM/DARE-TA-mathcode",
+    "dare_ta_m_i_c_dual": "/root/autodl-tmp/models/DualAIM/DARE-TA-mathcodeinstruct",
+    "dare_ta_m_i_dual": "/root/autodl-tmp/models/DualAIM/DARE-TA-mathinstruct",
+    "ta_i_c": "/root/autodl-tmp/models/TA/TA-instruct-coder",
+    "ta_m_i_c": "/root/autodl-tmp/models/TA/TA-instruct-math-coder",
+    "ta_m_c": "/root/autodl-tmp/models/TA/TA-math-coder",
+    "ta_m_i": "/root/autodl-tmp/models/TA/TA-math-instruct",
+    "LAMBDA_0.3_OMEGA_0.4": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_0.3_OMEGA_0.4",
+    "LAMBDA_0.3_OMEGA_0.25": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_0.3_OMEGA_0.25",
+    "LAMBDA_0.7_OMEGA_0.7": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_0.7_OMEGA_0.7",
+    "LAMBDA_0.7_OMEGA_0.15": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_0.7_OMEGA_0.15",
+    "LAMBDA_0.7_OMEGA_0.25": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_0.7_OMEGA_0.25",
+    "LAMBDA_0.7_OMEGA_0.55": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_0.7_OMEGA_0.55",
+    "LAMBDA_0.10_OMEGA_0.4": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_0.10_OMEGA_0.40",
+    "LAMBDA_1.5_OMEGA_0.40": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_1.5_OMEGA_0.40",
+    "LAMBDA_1.10_OMEGA_0.4": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_1.10_OMEGA_0.4",
+    "LAMBDA_1.10_OMEGA_0.55": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_1.10_OMEGA_0.55"
+  }
+}

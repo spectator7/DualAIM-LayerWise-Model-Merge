@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "model_name": "LAMBDA_1.1_OMEGA_0.4",
+    "model_path": "/root/autodl-tmp/models/DualAIM_DARE_TA/LAMBDA_1.1_OMEGA_0.4",
+    "saved_at": "2026-05-09 23:38:27"
+  },
+  "results": {},
+  "configs": {},
+  "versions": {},
+  "n-shot": {},
+  "completed_display_tasks": [],
+  "task_runs": {}
+}

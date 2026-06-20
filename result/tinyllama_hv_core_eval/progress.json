@@ -1,0 +1,276 @@
+{
+  "saved_at": "2026-05-08 12:06:56",
+  "metrics_by_model": {
+    "base": {
+      "HellaSwag": 55.50000000000001,
+      "PIQA": 73.01414581066376,
+      "ARC-Challenge": 31.058020477815703,
+      "GSM8K": 3.0,
+      "MBPP": 14.000000000000002,
+      "LAMBADA": 57.99999999999999
+    },
+    "chat": {
+      "HellaSwag": 56.10000000000001,
+      "PIQA": 74.15669205658324,
+      "ARC-Challenge": 32.593856655290104,
+      "GSM8K": 1.6666666666666667,
+      "MBPP": 12.2,
+      "LAMBADA": 60.6
+    },
+    "mathcode": {
+      "HellaSwag": 43.0,
+      "PIQA": 67.79107725788901,
+      "ARC-Challenge": 30.2901023890785,
+      "GSM8K": 13.0,
+      "MBPP": 16.6,
+      "LAMBADA": 45.9
+    },
+    "merge_TA": {
+      "HellaSwag": 57.199999999999996,
+      "PIQA": 72.95973884657236,
+      "ARC-Challenge": 34.30034129692833,
+      "GSM8K": 2.666666666666667,
+      "MBPP": 11.4,
+      "LAMBADA": 57.49999999999999
+    },
+    "AIM": {
+      "HellaSwag": 57.8,
+      "PIQA": 73.5038084874864,
+      "ARC-Challenge": 34.30034129692833,
+      "GSM8K": 3.3333333333333335,
+      "MBPP": 11.4,
+      "LAMBADA": 56.10000000000001
+    },
+    "DualAIM": {
+      "HellaSwag": 57.3,
+      "PIQA": 73.3405875952122,
+      "ARC-Challenge": 34.641638225255974,
+      "GSM8K": 4.333333333333334,
+      "MBPP": 11.4,
+      "LAMBADA": 55.400000000000006
+    },
+    "FixedOmegeAIM": {
+      "HellaSwag": 56.99999999999999,
+      "PIQA": 73.5038084874864,
+      "ARC-Challenge": 34.38566552901024,
+      "GSM8K": 2.666666666666667,
+      "MBPP": 10.6,
+      "LAMBADA": 55.7
+    },
+    "NoDualAIM": {
+      "HellaSwag": 57.599999999999994,
+      "PIQA": 73.17736670293797,
+      "ARC-Challenge": 34.641638225255974,
+      "GSM8K": 2.666666666666667,
+      "MBPP": 12.4,
+      "LAMBADA": 56.2
+    }
+  },
+  "objectives_by_model": {
+    "base": {
+      "Commonsense": 53.190722096159824,
+      "Code": 14.000000000000002,
+      "Language": 57.99999999999999
+    },
+    "chat": {
+      "Commonsense": 54.28351623729112,
+      "Code": 12.2,
+      "Language": 60.6
+    },
+    "mathcode": {
+      "Commonsense": 47.027059882322504,
+      "Code": 16.6,
+      "Language": 45.9
+    },
+    "merge_TA": {
+      "Commonsense": 54.82002671450024,
+      "Code": 11.4,
+      "Language": 57.49999999999999
+    },
+    "AIM": {
+      "Commonsense": 55.201383261471584,
+      "Code": 11.4,
+      "Language": 56.10000000000001
+    },
+    "DualAIM": {
+      "Commonsense": 55.09407527348939,
+      "Code": 11.4,
+      "Language": 55.400000000000006
+    },
+    "FixedOmegeAIM": {
+      "Commonsense": 54.96315800549888,
+      "Code": 10.6,
+      "Language": 55.7
+    },
+    "NoDualAIM": {
+      "Commonsense": 55.13966830939798,
+      "Code": 12.4,
+      "Language": 56.2
+    }
+  },
+  "status_by_model": {
+    "base": "partial_with_failed_tasks (6/7)",
+    "chat": "partial_with_failed_tasks (6/7)",
+    "mathcode": "partial_with_failed_tasks (6/7)",
+    "merge_TA": "partial_with_failed_tasks (6/7)",
+    "AIM": "partial_with_failed_tasks (6/7)",
+    "DualAIM": "partial_with_failed_tasks (6/7)",
+    "FixedOmegeAIM": "partial_with_failed_tasks (6/7)",
+    "NoDualAIM": "partial (6/7)"
+  },
+  "failed_by_model": {
+    "base": "KeyboardInterrupt"
+  },
+  "failed_tasks_by_model": {
+    "base": {
+      "MathQA": {
+        "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+        "saved_at": "2026-05-08 11:53:11"
+      }
+    },
+    "chat": {
+      "MathQA": {
+        "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+        "saved_at": "2026-05-08 11:53:16"
+      }
+    },
+    "mathcode": {
+      "MathQA": {
+        "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+        "saved_at": "2026-05-08 11:53:20"
+      }
+    },
+    "merge_TA": {
+      "MathQA": {
+        "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+        "saved_at": "2026-05-08 11:53:24"
+      }
+    },
+    "AIM": {
+      "MathQA": {
+        "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+        "saved_at": "2026-05-08 11:53:29"
+      }
+    },
+    "DualAIM": {
+      "MathQA": {
+        "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+        "saved_at": "2026-05-08 11:53:33"
+      }
+    },
+    "FixedOmegeAIM": {
+      "MathQA": {
+        "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+        "saved_at": "2026-05-08 11:53:38"
+      }
+    },
+    "NoDualAIM": {
+      "MathQA": {
+        "error": "RuntimeError(\"All lm-eval task aliases failed for MathQA: ['mathqa']. Last error: RuntimeError('Dataset scripts are no longer supported, but found math_qa.py')\")",
+        "saved_at": "2026-05-08 11:59:40"
+      }
+    }
+  },
+  "completed_tasks_by_model": {
+    "base": [
+      "ARC-Challenge",
+      "GSM8K",
+      "HellaSwag",
+      "LAMBADA",
+      "MBPP",
+      "PIQA"
+    ],
+    "chat": [
+      "ARC-Challenge",
+      "GSM8K",
+      "HellaSwag",
+      "LAMBADA",
+      "MBPP",
+      "PIQA"
+    ],
+    "mathcode": [
+      "ARC-Challenge",
+      "GSM8K",
+      "HellaSwag",
+      "LAMBADA",
+      "MBPP",
+      "PIQA"
+    ],
+    "merge_TA": [
+      "ARC-Challenge",
+      "GSM8K",
+      "HellaSwag",
+      "LAMBADA",
+      "MBPP",
+      "PIQA"
+    ],
+    "AIM": [
+      "ARC-Challenge",
+      "GSM8K",
+      "HellaSwag",
+      "LAMBADA",
+      "MBPP",
+      "PIQA"
+    ],
+    "DualAIM": [
+      "ARC-Challenge",
+      "GSM8K",
+      "HellaSwag",
+      "LAMBADA",
+      "MBPP",
+      "PIQA"
+    ],
+    "FixedOmegeAIM": [
+      "ARC-Challenge",
+      "GSM8K",
+      "HellaSwag",
+      "LAMBADA",
+      "MBPP",
+      "PIQA"
+    ],
+    "NoDualAIM": [
+      "ARC-Challenge",
+      "GSM8K",
+      "HellaSwag",
+      "LAMBADA",
+      "MBPP",
+      "PIQA"
+    ]
+  },
+  "all_models": {
+    "base": "/root/autodl-tmp/models/tinyllama/TinyLlama-1.1B-base",
+    "chat": "/root/autodl-tmp/models/tinyllama/TinyLlama-1.1B-Chat-v1.0",
+    "mathcode": "/root/autodl-tmp/models/tinyllama/TinyLlama-1.1B-MathCode",
+    "merge_TA": "/root/autodl-tmp/models/tinyllama/TinyLlama-dot-v2.0-TA",
+    "AIM": "/root/autodl-tmp/models/tinyllama/TinyLlama-AIM-dot-v2.0-TA",
+    "DualAIM": "/root/autodl-tmp/models/DualAIM/TinyLlama-dot-v2.0-TA",
+    "FixedOmegeAIM": "/root/autodl-tmp/models/DualAIM/TinyLlama-TA-fixed-omega",
+    "NoDualAIM": "/root/autodl-tmp/models/DualAIM/TinyLlama-TA-NoDual"
+  },
+  "paper_metric_names": [
+    "HellaSwag",
+    "PIQA",
+    "ARC-Challenge",
+    "GSM8K",
+    "MathQA",
+    "MBPP",
+    "LAMBADA"
+  ],
+  "hv_objective_specs": {
+    "Commonsense": [
+      "HellaSwag",
+      "PIQA",
+      "ARC-Challenge"
+    ],
+    "MathLight": [
+      "GSM8K",
+      "MathQA"
+    ],
+    "Code": [
+      "MBPP"
+    ],
+    "Language": [
+      "LAMBADA"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+model_name,task,accuracy,num_samples,num_classes,split,hf_dataset
+dual_aim_ta_alpha0.6_lam0.2_ome0.4,sun397,0.5543073047858942,19850,397,test,tanganke/sun397
+dual_aim_ta_alpha0.6_lam0.2_ome0.4,mnist,0.4189,10000,10,test,ylecun/mnist
+dual_aim_ta_alpha0.6_lam0.2_ome0.4,eurosat,0.9422222222222222,2700,10,test,tanganke/eurosat
+dual_aim_ta_alpha0.6_lam0.2_ome0.4,gtsrb,0.9176563737133808,12630,43,test,tanganke/gtsrb
+dual_aim_ta_alpha0.6_lam0.2_ome0.4,dtd,0.5691489361702128,1880,47,test,tanganke/dtd

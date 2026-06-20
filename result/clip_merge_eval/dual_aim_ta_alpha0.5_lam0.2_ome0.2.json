@@ -1,0 +1,58 @@
+{
+  "model_name": "dual_aim_ta_alpha0.5_lam0.2_ome0.2",
+  "model_path": "/root/autodl-tmp/models/clip_dual_aim_outputs/ta_alpha0.5_dual_lam0p2_omega0p2/full_clip",
+  "results": [
+    {
+      "task": "sun397",
+      "hf_dataset": "tanganke/sun397",
+      "split": "test",
+      "num_samples": 19850,
+      "num_classes": 397,
+      "accuracy": 0.5616624685138539
+    },
+    {
+      "task": "mnist",
+      "hf_dataset": "ylecun/mnist",
+      "split": "test",
+      "num_samples": 10000,
+      "num_classes": 10,
+      "accuracy": 0.4234
+    },
+    {
+      "task": "eurosat",
+      "hf_dataset": "tanganke/eurosat",
+      "split": "test",
+      "num_samples": 2700,
+      "num_classes": 10,
+      "accuracy": 0.9403703703703704
+    },
+    {
+      "task": "gtsrb",
+      "hf_dataset": "tanganke/gtsrb",
+      "split": "test",
+      "num_samples": 12630,
+      "num_classes": 43,
+      "accuracy": 0.9083135391923991
+    },
+    {
+      "task": "dtd",
+      "hf_dataset": "tanganke/dtd",
+      "split": "test",
+      "num_samples": 1880,
+      "num_classes": 47,
+      "accuracy": 0.5686170212765957
+    }
+  ],
+  "summary": {
+    "all_avg": 0.6804726798706439,
+    "target_avg": 0.6804726798706439,
+    "non_target_avg": null,
+    "completed_tasks": [
+      "dtd",
+      "eurosat",
+      "gtsrb",
+      "mnist",
+      "sun397"
+    ]
+  }
+}
